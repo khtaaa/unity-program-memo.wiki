@@ -18,3 +18,9 @@ if (Input.GetMouseButtonDown(0)){処理}
 ````
 if (Input.GetMouseButtonDown(1)){処理}
 ````
+
+その他の入力
+````
+KeyCode.Space//スペース
+KeyCode.UpArrow//上矢印
+````
