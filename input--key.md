@@ -12,3 +12,11 @@ if (Input.GetKeyUp(KeyCode.A))
 ````
 if (Input.GetKey(KeyCode.A))
 ````
+左クリックしたとき
+````
+if (Input.GetMouseButtonDown(0))
+````
+右クリックしたとき
+````
+if (Input.GetMouseButtonDown(1))
+````
